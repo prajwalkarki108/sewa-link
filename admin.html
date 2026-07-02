@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8">
+  <title>SEWA_LINK - Admin Panel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container wide">
+    <h2>Admin/Staff Panel</h2>
+
+    <select id="filterWard">
+      <option value="">All Wards</option>
+      <option value="Ward-1">Ward-1</option>
+      <option value="Ward-2">Ward-2</option>
+      <option value="Ward-3">Ward-3</option>
+      <option value="Ward-4">Ward-4</option>
+      <option value="Ward-5">Ward-5</option>
+    </select>
+
+    <select id="filterStatus">
+      <option value="">All Status</option>
+      <option value="Pending">Pending</option>
+      <option value="In Progress">In Progress</option>
+      <option value="Resolved">Resolved</option>
+    </select>
+
+    <div id="adminList"></div>
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

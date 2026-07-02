@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8">
+  <title>SEWA_LINK - Report Issue</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Report an Issue</h2>
+    <form id="reportForm">
+      <select id="category" required>
+        <option value="">Select Category</option>
+        <option value="Electricity">Electricity</option>
+        <option value="Garbage">Garbage</option>
+        <option value="Water Supply">Water Supply</option>
+        <option value="Road/Drainage">Road/Drainage</option>
+        <option value="Street Light">Street Light</option>
+        <option value="Other">Other</option>
+      </select><br>
+
+      <textarea id="description" placeholder="Describe the issue..." required></textarea><br>
+
+      <input type="file" id="photo" accept="image/*" required><br>
+
+      <button type="button" id="getLocationBtn">📍 Use My Location</button>
+      <p id="locationStatus"></p>
+
+      <button type="submit">Submit Report</button>
+    </form>
+    <p id="message"></p>
+    <p><a href="my-report.html">View My Reports</a></p>
+  </div>
+
+  <script type="module" src="js/report.js"></script>
+</body>
+</html>

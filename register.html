@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8">
+  <title>SEWA_LINK - Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Register - SEWA_LINK</h2>
+    <form id="registerForm">
+      <input type="text" id="fullName" placeholder="Full Name" required><br>
+      <input type="email" id="email" placeholder="Email" required><br>
+      <input type="password" id="password" placeholder="Password" required><br>
+      <select id="ward" required>
+        <option value="">Select Ward</option>
+        <option value="Ward-1">Ward-1</option>
+        <option value="Ward-2">Ward-2</option>
+        <option value="Ward-3">Ward-3</option>
+        <option value="Ward-4">Ward-4</option>
+        <option value="Ward-5">Ward-5</option>
+      </select><br>
+      <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+    <p>Already have account? <a href="index.html">Login here</a></p>
+  </div>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>
